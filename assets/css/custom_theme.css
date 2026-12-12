@@ -159,13 +159,13 @@
 /* Global theme colors — Light mode */
 html[data-theme="light"] {
   --global-theme-color: #9732F0;
-  --global-hover-color: #A033FF;
+  --global-hover-color: #BB7AF5;
 }
 
 /* Global theme colors — Dark mode */
 html[data-theme="dark"] {
-  --global-theme-color: #A37AEB;
-  --global-hover-color: #D393FB;
+  --global-theme-color: #A67EEC;
+  --global-hover-color: #B290EF;
 }
 /* About page profile image sizing */
 :root {
