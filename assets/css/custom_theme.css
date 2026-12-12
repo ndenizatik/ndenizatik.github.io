@@ -158,8 +158,8 @@
 
 /* Global theme colors — Light mode */
 html[data-theme="light"] {
-  --global-theme-color: #5F5EAD;
-  --global-hover-color: #7473BA;
+  --global-theme-color: #7327D6;
+  --global-hover-color: #9257E0;
 }
 
 /* Global theme colors — Dark mode */
