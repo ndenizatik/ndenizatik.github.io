@@ -164,8 +164,8 @@ html[data-theme="light"] {
 
 /* Global theme colors — Dark mode */
 html[data-theme="dark"] {
-  --global-theme-color: #BCA3DC;
-  --global-hover-color: #CEBAE3;
+  --global-theme-color: #AF7DF0;
+  --global-hover-color: #CAA8F5;
 }
 /* About page profile image sizing */
 :root {
