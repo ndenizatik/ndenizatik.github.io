@@ -25,7 +25,7 @@ latest_posts:
 
 Hello, my name is Deniz (she/her). I am a **psycholinguist** and **cognitive scientist**.
 
-**As a person**, I am forever fascinated by just how much **variability** languages exhibit, both across and within themselves. So, I spend a lot of time thinking about how we, as humans, navigate and sometimes even take advantage of this variability to communicate, learn, and reason in different **linguistic and social contexts** throughout development.
+**As an inquisitive person**, I am forever fascinated by just how much **variability** languages exhibit, both across and within themselves. So, I spend a lot of time thinking about how we, as humans, navigate and sometimes even take advantage of this variability to communicate, learn, and reason in different **linguistic and social contexts** throughout development.
 
 **As a researcher**, I combine developmental, psycholinguistic, sociolinguistic, and cognitive science approaches to explore these questions. I am particularly interested in how young children process and learn from **unfamiliar-accented speech** (This is what I prefer to call it. We all have accents, so all speech is "accented"!). My dissertation and publications have primarily focused on two questions:
 
